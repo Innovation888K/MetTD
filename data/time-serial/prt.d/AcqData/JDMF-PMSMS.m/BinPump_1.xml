@@ -1,0 +1,282 @@
+<PumpMethod xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ModuleType="G7120A" xsdName="PumpMethod.xsd" schemaVersion="1.0.5" schemaSI="3" ModuleOptions="">
+  <ConfigurationXml>&lt;PumpConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xsdName="PumpConfig.xsd" schemaVersion="1.0.3" schemaSI="0"&gt;&lt;DisplayName&gt;Binary Pump&lt;/DisplayName&gt;&lt;SerialNumber&gt;DEBAY05751&lt;/SerialNumber&gt;&lt;ModuleType&gt;G7120A&lt;/ModuleType&gt;&lt;ModuleDisplayType&gt;G7120A&lt;/ModuleDisplayType&gt;&lt;ConnectionInfo&gt;&lt;ConnectionType&gt;ConnectionType_IPAddress&lt;/ConnectionType&gt;&lt;IPAddress&gt;192.168.254.11&lt;/IPAddress&gt;&lt;/ConnectionInfo&gt;&lt;FirmwareRevision&gt;B.07.37 [0002]&lt;/FirmwareRevision&gt;&lt;IsExternalContactsBoardInstalled&gt;false&lt;/IsExternalContactsBoardInstalled&gt;&lt;IsSealWashInstalled&gt;false&lt;/IsSealWashInstalled&gt;&lt;IsSolventSelectionValveInstalled&gt;true&lt;/IsSolventSelectionValveInstalled&gt;&lt;IsFlowSensorInstalled&gt;false&lt;/IsFlowSensorInstalled&gt;&lt;FlowSensorVersion&gt;FS1_20microl&lt;/FlowSensorVersion&gt;&lt;PressureUnit&gt;Unit_Bar&lt;/PressureUnit&gt;&lt;IsEmulationModeEnabled&gt;false&lt;/IsEmulationModeEnabled&gt;&lt;InstalledMixer&gt;&lt;MixerType&gt;StdJetWeaver&lt;/MixerType&gt;&lt;/InstalledMixer&gt;&lt;/PumpConfig&gt;</ConfigurationXml>
+  <Timetable>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="ad09fa56-818e-429a-8817-a7d44471afe3">
+      <Time>2</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="3ddc7831-420c-4677-ba73-4b58934e30b7">
+      <Time>2</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="8b7b3964-dece-4371-b196-dc68ff61efd6">
+      <Time>2</Time>
+      <PercentA>95</PercentA>
+      <PercentB>5</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="1d13d717-09ca-4db5-aab1-d969fc88d1e6">
+      <Time>12</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="e327bd00-edf0-4be7-a327-93ac83912496">
+      <Time>12</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="17b25bf8-b1b3-4137-a267-ea8445b5202d">
+      <Time>12</Time>
+      <PercentA>66.5</PercentA>
+      <PercentB>33.5</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="82016f6f-9178-441c-b215-88e0b1071773">
+      <Time>23</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="60689cc0-84c6-4811-8609-fcac2378c326">
+      <Time>23</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="21a625dd-6a76-44f4-985a-6d3fa56f23dd">
+      <Time>23</Time>
+      <PercentA>45</PercentA>
+      <PercentB>55</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="1d70c0dd-7bea-479a-864f-1fffe3e2d180">
+      <Time>27</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="6b6e8e29-f425-4f29-97ea-837fa1d108e5">
+      <Time>27</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="b7fb791e-c7a8-4d05-aedc-53abb12b6781">
+      <Time>27</Time>
+      <PercentA>43</PercentA>
+      <PercentB>57</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="08e224f6-b001-4ccb-992a-51e51b5be576">
+      <Time>30</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="3d4a4a44-0e26-4639-9d57-7539d4d67518">
+      <Time>30</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="4fadeb8e-2f7f-44e7-94e0-85b6c6978d3b">
+      <Time>30</Time>
+      <PercentA>38</PercentA>
+      <PercentB>62</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="944c795e-2d23-4545-963e-9103dbc97749">
+      <Time>31.5</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="ea7026de-b080-4ceb-80a4-311120bd014f">
+      <Time>31.5</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="363decc2-9a96-431e-9ca3-a322ccba9488">
+      <Time>31.5</Time>
+      <PercentA>27</PercentA>
+      <PercentB>73</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="aa6559a6-7aa7-4378-9f6c-a9c3fb4efe60">
+      <Time>34</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="ff801450-ebcc-42cd-9829-76593527095c">
+      <Time>34</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="3f9480cb-0a9f-41e1-b82c-b462c623054d">
+      <Time>34</Time>
+      <PercentA>15</PercentA>
+      <PercentB>85</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="58490c09-ee69-4581-ac43-589ffde672f2">
+      <Time>37</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="72079133-8d73-41ea-9853-f9352d6a528c">
+      <Time>37</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="41ed2184-f1cd-4bb5-9254-1026a1596a2c">
+      <Time>37</Time>
+      <PercentA>0</PercentA>
+      <PercentB>100</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="e96c18f0-24dc-4ab2-8ba0-752ccb6a7f61">
+      <Time>40</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="03eb584c-e4eb-4b3d-a8bc-ae4cc8fb8b60">
+      <Time>40</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="2919acf8-d8f1-4be4-a896-33f423522642">
+      <Time>40</Time>
+      <PercentA>0</PercentA>
+      <PercentB>100</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="2aff21cf-b691-421b-8203-c8d12c664b58">
+      <Time>41</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="1c143b32-0e92-4605-a8a8-d99defaa456b">
+      <Time>41</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="16d42f4a-3e00-4e5d-bf84-4143a10fb3a0">
+      <Time>41</Time>
+      <PercentA>95</PercentA>
+      <PercentB>5</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeFlowType" ObjectID="676c98ec-556d-4059-a258-3267f1a6d121">
+      <Time>45</Time>
+      <Flow>0.3</Flow>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangePressureType" ObjectID="fa0e3adf-4805-4b20-aead-2bd0eb524aa8">
+      <Time>45</Time>
+      <HighPressureLimit>850</HighPressureLimit>
+    </TimetableEntry>
+    <TimetableEntry xsi:type="ChangeSolventCompositionType" ObjectID="c6d8defa-95a7-4818-b832-c20048eca018">
+      <Time>45</Time>
+      <PercentA>95</PercentA>
+      <PercentB>5</PercentB>
+      <PercentC>0</PercentC>
+      <PercentD>0</PercentD>
+    </TimetableEntry>
+  </Timetable>
+  <StopTime>
+    <StopTimeMode>StopTime_Set</StopTimeMode>
+    <StopTimeValue>45</StopTimeValue>
+  </StopTime>
+  <PostTime>
+    <PostTimeMode>PostTime_Off</PostTimeMode>
+  </PostTime>
+  <Flow>0.3</Flow>
+  <UseSolventTypes>true</UseSolventTypes>
+  <StrokeMode>Synchronized</StrokeMode>
+  <StrokeA>
+    <AutomaticStrokeCalculation>true</AutomaticStrokeCalculation>
+  </StrokeA>
+  <CompressA>
+    <CompressibilityMode>CompressibilityValueSet</CompressibilityMode>
+    <CompressibilityValueSet>45</CompressibilityValueSet>
+  </CompressA>
+  <CompressB>
+    <CompressibilityMode>CompressibilityValueSet</CompressibilityMode>
+    <CompressibilityValueSet>75</CompressibilityValueSet>
+  </CompressB>
+  <SolventComposition>
+    <SolventElement>
+      <Channel>Channel_A</Channel>
+      <Channel1UserName>0.1%FA</Channel1UserName>
+      <Channel2UserName />
+      <SelectedSolventChannel>Channel1</SelectedSolventChannel>
+      <Used>true</Used>
+      <Percentage>95</Percentage>
+      <Channel1ExtendedSolventType>
+        <Mode>Solventtype</Mode>
+        <SolventDescription>
+          <Definition>
+            <Name>Water V.03</Name>
+            <IsPure>true</IsPure>
+            <CRC>-842211227</CRC>
+            <SolventStripes>0.0,"t10,48.6314t100,47.652t200,46.6104t300,45.6179t400,44.6746t500,43.7805t600,42.9355t700,42.1396t800,41.3929t900,40.6953t1000,40.0469t1100,39.4476t1200,38.8975"</SolventStripes>
+          </Definition>
+          <Percent>100</Percent>
+        </SolventDescription>
+      </Channel1ExtendedSolventType>
+      <Channel2ExtendedSolventType>
+        <Mode>Solventtype</Mode>
+        <SolventDescription>
+          <Definition>
+            <Name>Water V.03</Name>
+            <IsPure>true</IsPure>
+            <CRC>-842211227</CRC>
+            <SolventStripes>0.0,"t10,48.6314t100,47.652t200,46.6104t300,45.6179t400,44.6746t500,43.7805t600,42.9355t700,42.1396t800,41.3929t900,40.6953t1000,40.0469t1100,39.4476t1200,38.8975"</SolventStripes>
+          </Definition>
+          <Percent>100</Percent>
+        </SolventDescription>
+      </Channel2ExtendedSolventType>
+    </SolventElement>
+    <SolventElement>
+      <Channel>Channel_B</Channel>
+      <Channel1UserName />
+      <Channel2UserName />
+      <SelectedSolventChannel>Channel2</SelectedSolventChannel>
+      <Used>true</Used>
+      <Percentage>5</Percentage>
+      <Channel1ExtendedSolventType>
+        <Mode>Solventtype</Mode>
+        <SolventDescription>
+          <Definition>
+            <Name>Acetonitrile V.03</Name>
+            <IsPure>true</IsPure>
+            <CRC>213890</CRC>
+            <SolventStripes>0.0,"t10,48.6314t100,47.652t200,46.6104t300,45.6179t400,44.6746t500,43.7805t600,42.9355t700,42.1396t800,41.3929t900,40.6953t1000,40.0469t1100,39.4476t1200,38.8975"</SolventStripes>
+            <SolventStripes>10.0,"t10,46.2002t100,45.4426t200,44.6294t300,43.8463t400,43.0931t500,42.37t600,41.677t700,41.0139t800,40.381t900,39.778t1000,39.2051t1100,38.6623t1200,38.1495"</SolventStripes>
+            <SolventStripes>20.0,"t10,48.1224t100,47.1707t200,46.1654t300,45.2151t400,44.3196t500,43.4791t600,42.6934t700,41.9627t800,41.2869t900,40.666t1000,40.1t1100,39.589t1200,39.1328"</SolventStripes>
+            <SolventStripes>30.0,"t10,52.1359t100,50.9365t200,49.6729t300,48.482t400,47.3638t500,46.3182t600,45.3454t700,44.4452t800,43.6177t900,42.8629t1000,42.1808t1100,41.5714t1200,41.0347"</SolventStripes>
+            <SolventStripes>40.0,"t10,56.3616t100,55.0724t200,53.7082t300,52.4159t400,51.1954t500,50.0467t600,48.9699t700,47.9649t800,47.0318t900,46.1705t1000,45.381t1100,44.6634t1200,44.0177"</SolventStripes>
+            <SolventStripes>50.0,"t10,62.5574t100,60.9971t200,59.3461t300,57.7819t400,56.3046t500,54.9142t600,53.6107t700,52.3941t800,51.2644t900,50.2216t1000,49.2656t1100,48.3966t1200,47.6144"</SolventStripes>
+            <SolventStripes>60.0,"t10,69.7861t100,67.8212t200,65.7539t300,63.8086t400,61.9853t500,60.284t600,58.7046t700,57.2473t800,55.912t900,54.6987t1000,53.6074t1100,52.638t1200,51.7907"</SolventStripes>
+            <SolventStripes>70.0,"t10,78.6884t100,76.2043t200,73.6022t300,71.1664t400,68.897t500,66.794t600,64.8574t700,63.0871t800,61.4832t900,60.0457t1000,58.7745t1100,57.6697t1200,56.7313"</SolventStripes>
+            <SolventStripes>80.0,"t10,88.8829t100,85.9t200,82.769t300,79.8308t400,77.0856t500,74.5333t600,72.1738t700,70.0073t800,68.0336t900,66.2529t1000,64.665t1100,63.2701t1200,62.068"</SolventStripes>
+            <SolventStripes>90.0,"t10,101.5311t100,97.8406t200,93.9826t300,90.38t400,87.0328t500,83.9409t600,81.1044t700,78.5233t800,76.1976t900,74.1272t1000,72.3122t1100,70.7526t1200,69.4484"</SolventStripes>
+            <SolventStripes>100.0,"t10,119.4267t100,114.7299t200,109.8105t300,105.2063t400,100.9172t500,96.9432t600,93.2843t700,89.9405t800,86.9118t900,84.1983t1000,81.7998t1100,79.7165t1200,77.9483"</SolventStripes>
+          </Definition>
+          <Percent>100</Percent>
+        </SolventDescription>
+      </Channel1ExtendedSolventType>
+      <Channel2ExtendedSolventType>
+        <Mode>Solventtype</Mode>
+        <SolventDescription>
+          <Definition>
+            <Name>Acetonitrile V.03</Name>
+            <IsPure>true</IsPure>
+            <CRC>213890</CRC>
+            <SolventStripes>0.0,"t10,48.6314t100,47.652t200,46.6104t300,45.6179t400,44.6746t500,43.7805t600,42.9355t700,42.1396t800,41.3929t900,40.6953t1000,40.0469t1100,39.4476t1200,38.8975"</SolventStripes>
+            <SolventStripes>10.0,"t10,46.2002t100,45.4426t200,44.6294t300,43.8463t400,43.0931t500,42.37t600,41.677t700,41.0139t800,40.381t900,39.778t1000,39.2051t1100,38.6623t1200,38.1495"</SolventStripes>
+            <SolventStripes>20.0,"t10,48.1224t100,47.1707t200,46.1654t300,45.2151t400,44.3196t500,43.4791t600,42.6934t700,41.9627t800,41.2869t900,40.666t1000,40.1t1100,39.589t1200,39.1328"</SolventStripes>
+            <SolventStripes>30.0,"t10,52.1359t100,50.9365t200,49.6729t300,48.482t400,47.3638t500,46.3182t600,45.3454t700,44.4452t800,43.6177t900,42.8629t1000,42.1808t1100,41.5714t1200,41.0347"</SolventStripes>
+            <SolventStripes>40.0,"t10,56.3616t100,55.0724t200,53.7082t300,52.4159t400,51.1954t500,50.0467t600,48.9699t700,47.9649t800,47.0318t900,46.1705t1000,45.381t1100,44.6634t1200,44.0177"</SolventStripes>
+            <SolventStripes>50.0,"t10,62.5574t100,60.9971t200,59.3461t300,57.7819t400,56.3046t500,54.9142t600,53.6107t700,52.3941t800,51.2644t900,50.2216t1000,49.2656t1100,48.3966t1200,47.6144"</SolventStripes>
+            <SolventStripes>60.0,"t10,69.7861t100,67.8212t200,65.7539t300,63.8086t400,61.9853t500,60.284t600,58.7046t700,57.2473t800,55.912t900,54.6987t1000,53.6074t1100,52.638t1200,51.7907"</SolventStripes>
+            <SolventStripes>70.0,"t10,78.6884t100,76.2043t200,73.6022t300,71.1664t400,68.897t500,66.794t600,64.8574t700,63.0871t800,61.4832t900,60.0457t1000,58.7745t1100,57.6697t1200,56.7313"</SolventStripes>
+            <SolventStripes>80.0,"t10,88.8829t100,85.9t200,82.769t300,79.8308t400,77.0856t500,74.5333t600,72.1738t700,70.0073t800,68.0336t900,66.2529t1000,64.665t1100,63.2701t1200,62.068"</SolventStripes>
+            <SolventStripes>90.0,"t10,101.5311t100,97.8406t200,93.9826t300,90.38t400,87.0328t500,83.9409t600,81.1044t700,78.5233t800,76.1976t900,74.1272t1000,72.3122t1100,70.7526t1200,69.4484"</SolventStripes>
+            <SolventStripes>100.0,"t10,119.4267t100,114.7299t200,109.8105t300,105.2063t400,100.9172t500,96.9432t600,93.2843t700,89.9405t800,86.9118t900,84.1983t1000,81.7998t1100,79.7165t1200,77.9483"</SolventStripes>
+          </Definition>
+          <Percent>100</Percent>
+        </SolventDescription>
+      </Channel2ExtendedSolventType>
+    </SolventElement>
+  </SolventComposition>
+  <LowPressureLimit>0</LowPressureLimit>
+  <HighPressureLimit>850</HighPressureLimit>
+  <MaximumFlowRamp>100</MaximumFlowRamp>
+  <FlowRampDown>100</FlowRampDown>
+  <ExpectedMixerType>None</ExpectedMixerType>
+</PumpMethod>

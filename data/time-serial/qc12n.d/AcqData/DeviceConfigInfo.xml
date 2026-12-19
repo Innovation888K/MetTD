@@ -1,0 +1,34 @@
+<DeviceConfigInformation>
+  <Device>
+    <DeviceID>TCC_1</DeviceID>
+    <DisplayName>Column Comp.</DisplayName>
+  </Device>
+  <Device>
+    <DeviceID>HiP-ALS_1</DeviceID>
+    <DisplayName>Multisampler</DisplayName>
+  </Device>
+  <Parameter>
+    <DeviceID>TCC_1</DeviceID>
+    <ResourceName>ExtendedRunInformation</ResourceName>
+    <ResourceID>RunStart_ValvePosition_Description</ResourceID>
+    <Value />
+    <Units />
+    <DisplayName>Run Start Valve Pos. Desc.</DisplayName>
+  </Parameter>
+  <Parameter>
+    <DeviceID>TCC_1</DeviceID>
+    <ResourceName>ExtendedRunInformation</ResourceName>
+    <ResourceID>RunStart_ValvePosition_Number</ResourceID>
+    <Value />
+    <Units />
+    <DisplayName>Run Start Valve Pos. No.</DisplayName>
+  </Parameter>
+  <Parameter>
+    <DeviceID>HiP-ALS_1</DeviceID>
+    <ResourceName>method</ResourceName>
+    <ResourceID>Thermostat_Temperature</ResourceID>
+    <Value />
+    <Units>°C</Units>
+    <DisplayName>Thermostat Temp.</DisplayName>
+  </Parameter>
+</DeviceConfigInformation>
