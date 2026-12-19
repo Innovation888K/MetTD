@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DefaultMassCalibration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="DefaultMassCal.xsd">
+  <Version>1</Version>
+  <DefaultCalibrations>
+    <DefaultCalibration DefaultCalibrationID="1">
+      <ApexCalibration>False</ApexCalibration>
+      <Step Number="1">
+        <CalibrationTechnique>ExternalReference</CalibrationTechnique>
+        <CalibrationFormula>Traditional</CalibrationFormula>
+        <NumberOfCoefficients>2</NumberOfCoefficients>
+        <ValueUseFlags>0</ValueUseFlags>
+        <Values>
+          <Value Number="1">0.000347087606434209</Value>
+          <Value Number="2">999.924160899612</Value>
+        </Values>
+      </Step>
+      <Step Number="2">
+        <CalibrationTechnique>ExternalReference</CalibrationTechnique>
+        <CalibrationFormula>Polynomial</CalibrationFormula>
+        <NumberOfCoefficients>8</NumberOfCoefficients>
+        <ValueUseFlags>1896</ValueUseFlags>
+        <Values>
+          <Value Number="1">32308.2868147253</Value>
+          <Value Number="2">151312.867441922</Value>
+          <Value Number="3">-8.09159771397759E-18</Value>
+          <Value Number="4">7.79933451812052E-27</Value>
+          <Value Number="5">-9.66460707166952E-32</Value>
+          <Value Number="6">4.10914307170408E-42</Value>
+          <Value Number="7">-1.27028811680003E-47</Value>
+          <Value Number="8">-5.41183367763587E-54</Value>
+        </Values>
+      </Step>
+    </DefaultCalibration>
+    <DefaultCalibration DefaultCalibrationID="2">
+      <ApexCalibration>False</ApexCalibration>
+      <Step Number="1">
+        <CalibrationTechnique>ExternalReference</CalibrationTechnique>
+        <CalibrationFormula>Traditional</CalibrationFormula>
+        <NumberOfCoefficients>2</NumberOfCoefficients>
+        <ValueUseFlags>0</ValueUseFlags>
+        <Values>
+          <Value Number="1">0.000347053923137881</Value>
+          <Value Number="2">1001.19721493126</Value>
+        </Values>
+      </Step>
+      <Step Number="2">
+        <CalibrationTechnique>ExternalReference</CalibrationTechnique>
+        <CalibrationFormula>Polynomial</CalibrationFormula>
+        <NumberOfCoefficients>8</NumberOfCoefficients>
+        <ValueUseFlags>1520</ValueUseFlags>
+        <Values>
+          <Value Number="1">31628.9011375069</Value>
+          <Value Number="2">154389.813635696</Value>
+          <Value Number="3">-6.77944438054522E-22</Value>
+          <Value Number="4">3.52941532228435E-26</Value>
+          <Value Number="5">-6.51080492872391E-31</Value>
+          <Value Number="6">5.3632594655333E-36</Value>
+          <Value Number="7">-1.78825310497177E-41</Value>
+          <Value Number="8">8.62879811549533E-53</Value>
+        </Values>
+      </Step>
+    </DefaultCalibration>
+  </DefaultCalibrations>
+</DefaultMassCalibration>
