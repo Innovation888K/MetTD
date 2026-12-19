@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Devices>
+  <Version>1</Version>
+  <Device DeviceID="1">
+    <Name>QTOF</Name>
+    <DriverVersion>11.00.00</DriverVersion>
+    <FirmwareVersion>25.851</FirmwareVersion>
+    <ModelNumber>G6545B</ModelNumber>
+    <OrdinalNumber>1</OrdinalNumber>
+    <SerialNumber>SG2310E102</SerialNumber>
+    <Type>6</Type>
+    <StoredDataType>8</StoredDataType>
+    <Delay>0</Delay>
+    <Vendor>1</Vendor>
+  </Device>
+  <Device DeviceID="1011">
+    <Name>VWD</Name>
+    <ModelNumber>G7114B</ModelNumber>
+    <OrdinalNumber>1</OrdinalNumber>
+    <SerialNumber>DEBAU02393</SerialNumber>
+    <Type>15</Type>
+    <StoredDataType>3</StoredDataType>
+    <Delay>0</Delay>
+    <Vendor>1</Vendor>
+  </Device>
+  <Device DeviceID="1012">
+    <Name>HiP-ALS</Name>
+    <ModelNumber>G7167B</ModelNumber>
+    <OrdinalNumber>1</OrdinalNumber>
+    <SerialNumber>DEBAQ06788</SerialNumber>
+    <Type>21</Type>
+    <StoredDataType>2</StoredDataType>
+    <Delay>0</Delay>
+    <Vendor>1</Vendor>
+  </Device>
+  <Device DeviceID="1013">
+    <Name>BinPump</Name>
+    <ModelNumber>G7120A</ModelNumber>
+    <OrdinalNumber>1</OrdinalNumber>
+    <SerialNumber>DEBAY05751</SerialNumber>
+    <Type>31</Type>
+    <StoredDataType>2</StoredDataType>
+    <Delay>0</Delay>
+    <Vendor>1</Vendor>
+  </Device>
+  <Device DeviceID="1014">
+    <Name>TCC</Name>
+    <ModelNumber>G7116B</ModelNumber>
+    <OrdinalNumber>1</OrdinalNumber>
+    <SerialNumber>DEBAZ09037</SerialNumber>
+    <Type>40</Type>
+    <StoredDataType>2</StoredDataType>
+    <Delay>0</Delay>
+    <Vendor>1</Vendor>
+  </Device>
+</Devices>
